@@ -14,7 +14,7 @@
 
   <FilesMatch "\.php$">
     Require all granted
-    SetHandler proxy:unix:/run/php-fpm/php.sock|fcgi://localhost/
+    SetHandler proxy:unix:/run/php-fpm/domain.sock|fcgi://localhost/
   </FilesMatch>
 
   ## Logging
