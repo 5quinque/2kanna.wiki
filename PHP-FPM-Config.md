@@ -1,4 +1,4 @@
-`
+```
 [domain]
 user = domain
 group = users
@@ -13,4 +13,4 @@ pm.min_spare_servers = 2
 pm.max_spare_servers = 6
 chdir = /
 php_admin_value[memory_limit] = 256M
-`
+```
